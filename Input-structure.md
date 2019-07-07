@@ -1,1 +1,2 @@
-Graph to represent the 7 inputs
+The input structure should follow the graph below, see detailed explanation on next page
+![](https://www.google.com/search?rlz=1C5CHFA_enUS651US679&biw=1422&bih=683&tbm=isch&sa=1&ei=cTgiXcKvJJjVtAa9wKOoBA&q=cute+input+structure&oq=cute+input+structure&gs_l=img.3...13194.13811..14060...0.0..0.83.308.4......0....1..gws-wiz-img.OWgxI8elz1A#imgrc=oTF6ZHqYuJcYWM:)
