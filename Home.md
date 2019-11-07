@@ -1,10 +1,8 @@
-# Transcriptome wide transmission disequilibrium analysis identifies novel risk genes for autism spectrum disorder
+Welcome to the `TITANS` wiki. `TITANS` is a trio-based transcriptome-wide association study which addresses transmission disequilibrium of transcripts via pseudo-sibling simulation. We used TITANS to analyze trio-based data for autism spectrum disorder (ASD) but `TITANS` can be applied to any trio genotyped data.
 
+## 
+We used phased trios genotyping data with two disease-free parents and a diseased offspring. We generated pseudo-sibling genotypes by recombining the phased parental strands. We will obtain 3 pseudo-siblings in a family.
 
-## Background Information:
-Autism spectrum disorder (ASD) is a prevalent neurodevelopmental disorder with complex genetic architecture.
-Rare genetic variants and common variants have substantial contribution to ASD risk.
-Rare de novo variants have been investigated in ASD, but little is known about the role of common variants in ASD etiology
-
-## Overall Idea
-We introduce a novel statistical framework to quantify the transmission disequilibrium of genetically regulated transcriptomic activities from parents to offspring. •We generate three pseudo-sibling controls for each proband based on phased parental genotypes, apply genetic prediction models to impute gene expression levels and alternative splicing events in each tissue, and use conditional logistic regression to identify over- or under-transmission of imputed molecular activities
+<img src=".png"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
