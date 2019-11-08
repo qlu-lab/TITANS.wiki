@@ -16,5 +16,3 @@ Next, we imputed the gene expression (GE) for probands and pseudo-siblings using
 [Prepare](https://github.com/qlu-lab/TITANS/wiki/2.-Prepare-data) data
 
 [Tutorials](https://github.com/qlu-lab/TITANS/wiki/3.-Tutorials)
-
-[Interpretation]
