@@ -1,4 +1,4 @@
-Welcome to the `TITANS` wiki. `TITANS` is a trio-based transcriptome-wide association study which addresses transmission disequilibrium of transcripts via pseudo-sibling simulation. We used TITANS to analyze trio-based data for autism spectrum disorder (ASD) but `TITANS` can be applied to any trio genotyped data.
+Welcome to the `TITANS` wiki. `TITANS` is a trio-based transcriptome-wide association study which addresses transmission disequilibrium of transcripts via pseudosibling simulation. We used TITANS to analyze trio-based data for autism spectrum disorder (ASD) but `TITANS` can be applied to any trio genotyped data.
 
 ### Method Overview
 We used phased trios genotyping data with two disease-free parents and a diseased offspring. We generated pseudo-sibling genotypes by recombining the phased parental strands. We will obtain 3 pseudo-siblings in a family.
